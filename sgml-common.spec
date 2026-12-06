@@ -39,10 +39,10 @@ SGML catalogs manipulation.
 %setup -q
 %setup -q -D -a 1
 %setup -q -D -a 2
-%patch0 -p1 -b .umask
-%patch1 -p1 -b .xmldir
-%patch2 -p1 -b .quotes
-%patch3 -p1 -b .automake
+%patch 0 -p1 -b .umask
+%patch 1 -p1 -b .xmldir
+%patch 2 -p1 -b .quotes
+%patch 3 -p1 -b .automake
 
 autoreconf -fi
 
